@@ -221,3 +221,24 @@ const fullStack = [
     imgURL: "/img/backend/rails.png",
   },
 ];
+
+const homePage = document.querySelector(".home");
+const skillPage = document.querySelector(".skill");
+
+const skillTitle = document.getElementById("skillTitle");
+const skillDescription = document.getElementById("skillDescription");
+const skillQuestion = document.getElementById("skillQuestion");
+const skillImage = document.getElementById("skillImage");
+
+const progressBar = document.querySelector(".progress");
+
+const yesBtn = document.getElementById("yesBtn");
+const noBtn = document.getElementById("noBtn");
+
+const frontBtn = document.getElementById("frontBtn");
+const backBtn = document.getElementById("backBtn");
+const fullBtn = document.getElementById("fullBtn");
+
+let currentList = [];
+let currentIndex = 0;
+let answers = [];

@@ -22,6 +22,7 @@
 }
 a {
   text-decoration: none;
+  color: #000000;
 }
 .container {
   max-width: 1440px;
@@ -69,6 +70,9 @@ header {
 /* ================================
    =========  main  ============= 
    ================================*/
+main.home {
+  display: none;
+}
 .main-container {
   display: flex;
   min-height: 100vh;
@@ -130,6 +134,115 @@ header {
 .right-container .image-container img {
   width: 100%;
   height: 100%;
+}
+
+/* skills page */
+
+.skill .partitions .left-partition {
+  width: calc((100% - 1440px) / 2 + 541px);
+  background-color: #f1eee8;
+  flex-grow: 0;
+}
+.skill .partitions .right-partition {
+  flex-grow: 1;
+  background-color: #ffffff;
+}
+.skill .left-wrapper {
+  max-width: 541px;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.skill-logo-wrapper {
+  text-align: center;
+}
+.skill-logo-wrapper .shadow-wrapper {
+  background: url("img/logo-shadow.svg") no-repeat center center / cover;
+  width: 270.94px;
+  height: 21.59px;
+  margin-top: 10px;
+}
+.skill .right-wrapper {
+  flex-grow: 1;
+}
+
+.skill .right-contents .progress-slider {
+  margin-top: 130px;
+}
+.skill .right-contents .progress-slider p {
+  font-weight: 750;
+  font-size: 16px;
+  line-height: 100%;
+  color: #494949;
+  margin-bottom: 15px;
+}
+.skill .right-contents .progress-slider .slider {
+  height: 8px;
+  width: 576.13px;
+  border-radius: 4px;
+  background-color: #efefef;
+  position: relative;
+}
+.skill .right-contents .progress-slider .slider .progress {
+  height: 8px;
+  width: 48.01px;
+  background-color: #494949;
+  border-radius: 4px;
+}
+.skill .text-content .title h1 {
+  font-weight: 750;
+  font-size: 48px;
+  line-height: 100%;
+  margin-top: 174px;
+  margin-bottom: 20.25px;
+}
+.skill .text-content .description p {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  color: #9fa7ac;
+  width: 580px;
+}
+.skill .question-part {
+  position: absolute;
+  top: 553.29px;
+}
+.skill .question-part .question p {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+}
+.skill .answer-buttons {
+  display: flex;
+  gap: 40px;
+  margin-top: 50px;
+}
+.skill .answer-buttons .btn {
+  cursor: pointer;
+  width: 180px;
+  height: 50px;
+  border: 1px solid black;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.affirmative {
+  background-color: #000000;
+}
+.negative {
+  background-color: #ffffff;
+}
+.skill .answer-buttons .btn a {
+  font-weight: 750;
+  font-size: 20px;
+  line-height: 100%;
+  color: #000000;
+}
+.skill .answer-buttons .affirmative a {
+  color: #ffffff;
 }
 /* ================================
    =========  Footer  ============= 

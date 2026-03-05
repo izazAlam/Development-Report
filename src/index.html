@@ -29,13 +29,13 @@
                 <h1>Hello and welcome.</h1>
                 <p>Before we begin, please select a type of development.</p>
                 <div class="buttons">
-                  <div class="btn">
+                  <div class="btn" id="frontBtn">
                     <a href="">Front-end development</a>
                   </div>
-                  <div class="btn">
+                  <div class="btn" id="backBtn">
                     <a href="">Back-end development</a>
                   </div>
-                  <div class="btn">
+                  <div class="btn" id="fullBtn">
                     <a href="">Full stack development</a>
                   </div>
                 </div>
@@ -50,7 +50,60 @@
         </div>
       </div>
     </main>
-    <main class="skill"></main>
+    <main class="skill">
+      <div class="partitions">
+        <div class="left-partition"></div>
+        <div class="right-partition"></div>
+      </div>
+      <div class="container">
+        <div class="main-container">
+          <div class="left-wrapper">
+            <div class="skill-logo-wrapper">
+              <div class="logo">
+                <img id="skillImage" src="img/frontend/html5.png" alt="html5" />
+              </div>
+              <div class="shadow-wrapper"></div>
+            </div>
+          </div>
+          <div class="right-wrapper">
+            <div class="content-container">
+              <div class="right-contents">
+                <div class="progress-slider">
+                  <p>Front-end development</p>
+                  <div class="slider">
+                    <div class="progress"></div>
+                  </div>
+                </div>
+                <div class="text-content">
+                  <div class="title">
+                    <h1 id="skillTitle">HTML5</h1>
+                  </div>
+                  <div class="description">
+                    <p id="skillDescription">
+                      HTML5 is a markup language used for structuring and
+                      presenting content on the World Wide Web.
+                    </p>
+                  </div>
+                </div>
+                <div class="question-part">
+                  <div class="question">
+                    <p id="skillQuestion">Do you have knowledge about HTML5?</p>
+                  </div>
+                  <div class="answer-buttons">
+                    <div class="btn affirmative">
+                      <a href="" id="yesBtn">Yes</a>
+                    </div>
+                    <div class="btn negative">
+                      <a href="" id="noBtn">No</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
     <footer>
       <div class="container">
         <div class="footer-text content-container">
