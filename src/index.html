@@ -29,14 +29,14 @@
                 <h1>Hello and welcome.</h1>
                 <p>Before we begin, please select a type of development.</p>
                 <div class="buttons">
-                  <div class="btn" id="frontBtn">
-                    <a href="">Front-end development</a>
+                  <div class="skillBtn btn" id="frontBtn" data-skill="frontEnd">
+                    <a href="#">Front-end development</a>
                   </div>
-                  <div class="btn" id="backBtn">
-                    <a href="">Back-end development</a>
+                  <div class="skillBtn btn" id="backBtn" data-skill="backEnd">
+                    <a href="#">Back-end development</a>
                   </div>
-                  <div class="btn" id="fullBtn">
-                    <a href="">Full stack development</a>
+                  <div class="skillBtn btn" id="fullBtn" data-skill="fullStack">
+                    <a href="#">Full stack development</a>
                   </div>
                 </div>
               </div>
@@ -69,7 +69,7 @@
             <div class="content-container">
               <div class="right-contents">
                 <div class="progress-slider">
-                  <p>Front-end development</p>
+                  <p id="skillLabel">Front-end development</p>
                   <div class="slider">
                     <div class="progress"></div>
                   </div>
@@ -90,11 +90,11 @@
                     <p id="skillQuestion">Do you have knowledge about HTML5?</p>
                   </div>
                   <div class="answer-buttons">
-                    <div class="btn affirmative">
-                      <a href="" id="yesBtn">Yes</a>
+                    <div class="btn affirmative" id="yesBtn">
+                      <a href="#">Yes</a>
                     </div>
-                    <div class="btn negative">
-                      <a href="" id="noBtn">No</a>
+                    <div class="btn negative" id="noBtn">
+                      <a href="#">No</a>
                     </div>
                   </div>
                 </div>

@@ -71,7 +71,7 @@ header {
    =========  main  ============= 
    ================================*/
 main.home {
-  display: none;
+  display: block;
 }
 .main-container {
   display: flex;
@@ -137,7 +137,9 @@ main.home {
 }
 
 /* skills page */
-
+.skill {
+  display: none;
+}
 .skill .partitions .left-partition {
   width: calc((100% - 1440px) / 2 + 541px);
   background-color: #f1eee8;
@@ -156,7 +158,9 @@ main.home {
   align-items: center;
 }
 .skill-logo-wrapper {
-  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .skill-logo-wrapper .shadow-wrapper {
   background: url("img/logo-shadow.svg") no-repeat center center / cover;
@@ -243,6 +247,49 @@ main.home {
 }
 .skill .answer-buttons .affirmative a {
   color: #ffffff;
+}
+.skill-result-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 500px;
+  gap: 30px;
+}
+.skill-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.skill-status p {
+  font-weight: 750;
+  font-size: 16px;
+  line-height: 100%;
+}
+.status {
+  width: 9.353742599487305px;
+  height: 7.0153069496154785px;
+}
+.yes {
+  background: url("img/check.svg") no-repeat center center / cover;
+}
+.no {
+  background: url("img/cross.svg") no-repeat center center / cover;
+}
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 121px;
+}
+.back-button .back {
+  background: url("img/back.svg") no-repeat center center / cover;
+  width: 10.49px;
+  height: 10.55px;
+}
+.back-button p {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  color: #fa4b00;
 }
 /* ================================
    =========  Footer  ============= 
